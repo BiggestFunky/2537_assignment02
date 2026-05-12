@@ -1,0 +1,11 @@
+<%- include('templates/header', {authenticated: true}) %>
+
+<h1>Users</h1>
+
+<ul class="list-group mt-3" style="max-width: 600px;">
+    <% for(let i = 0; i < users.length; i++) { %>
+        <%- include('templates/user', {user: users[i]}) %>
+    <% } %>
+</ul>
+
+<%- include('templates/footer') %>

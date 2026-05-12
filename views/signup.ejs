@@ -1,0 +1,18 @@
+<%- include('templates/header', {authenticated: false}) %>
+
+<h1>Create Account</h1>
+
+<form action='/signupSubmit' method='post' class='mt-3' style='max-width: 400px;'>
+    <div class="mb-3">
+        <input name='name' type='text' placeholder='Name' class='form-control'>
+    </div>
+    <div class="mb-3">
+        <input name='email' type='email' placeholder='Email' class='form-control'>
+    </div>
+    <div class="mb-3">
+        <input name='password' type='password' placeholder='Password' class='form-control'>
+    </div>
+    <button class='btn btn-primary'>Submit</button>
+</form>
+
+<%- include('templates/footer') %>
